@@ -1,7 +1,7 @@
 {
- "name": "Zenit 26.5.1",
- "build": 50,
- "notes": "Zenit 26.5.1\n- Leads no longer need Gemini's Google Search: the server searches the web for free, reads each business's own site for public contacts, and your PC's AI picks the best ones and writes the messages (Gemini only when your PC is off)\n- Contacts on leads now come only from the business's own website, never made up\n- \"Find 5 now\" runs in the background and tells you when the leads are ready\n- Clearer message when Gemini's daily search limit is used up (chat keeps working)\n- Server 26.5.2: upload the new ZenitServer.zip to zenit.rabbyhossain.com\n",
- "size": 39239253,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=50"
+ "name": "Zenit 26.6.0",
+ "build": 51,
+ "notes": "Zenit 26.6.0\n- Online AI platforms: add free keys for Groq, OpenRouter, SambaNova, GitHub Models, Cloudflare, NVIDIA, Hugging Face, DeepSeek and more next to Gemini. Zenit uses them in your order and switches automatically when one is busy or out of free limit (AI settings \u203a Online AI platforms)\n- Each platform: fast and smart model (pick from its live list), use for all / quick / smart jobs, test button, answers today and resting status\n- Leads: send the email straight from Zenit with your own mailbox; the lead moves to Contacted (follow-ups too)\n- Swipe to delete now takes two swipes: the first shows Delete, the second (or a tap on Delete) deletes\n- Upload checklist: buttons fit properly, and you see the title, description and tags before copying\n- Server 26.6.0: upload the new ZenitServer.zip to zenit.rabbyhossain.com\n",
+ "size": 39304985,
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=51"
 }
