@@ -1,7 +1,7 @@
 {
  "name": "Zenit 26.6.1",
- "build": 52,
+ "build": 53,
  "notes": "Zenit 26.6.1\n- Online AI platforms: no limit. Add as many as you like, the same platform more than once (another key or account) and any number of your own OpenAI-compatible platforms, each with its own name\n- Each one has its own key, models, order, test, answers today and resting time; Zenit switches down the whole list automatically\n- Server 26.6.1: upload the new ZenitServer.zip to zenit.rabbyhossain.com\n",
- "size": 39304989,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=52"
+ "size": 39304985,
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=53"
 }
