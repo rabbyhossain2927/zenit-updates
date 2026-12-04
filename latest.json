@@ -1,7 +1,7 @@
 {
  "name": "Zenit 26.7.0",
- "build": 54,
+ "build": 55,
  "notes": "Zenit 26.7.0 (in progress)\n- Money now matches Masher Hisab: monthly Income and Expenses count shared accounts too (only net worth leaves them out)\n- Notifications you turn off actually stop now, and deleted items stop reminding you\n- Trash keeps anything you delete anywhere in Zenit, with Restore and an Empty-trash button\n- Notes: Fix spelling and Fix grammar buttons, bigger bolder tabs\n- More page: 4 icons per row; Sleep and Weight live under Health only; PC is in More, not Settings\n- Video studio: one New-video button on the left\n- Today page shows your learning session; smoother home slider dots\n\nZenit 26.6.1\n- Online AI platforms: no limit. Add as many as you like, the same platform more than once (another key or account) and any number of your own OpenAI-compatible platforms, each with its own name\n- Each one has its own key, models, order, test, answers today and resting time; Zenit switches down the whole list automatically\n- Server 26.6.1: upload the new ZenitServer.zip to zenit.rabbyhossain.com\n",
  "size": 39305245,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=54"
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=55"
 }
