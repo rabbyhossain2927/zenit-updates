@@ -1,7 +1,7 @@
 {
- "name": "Zenit 26.9.2",
- "build": 64,
- "notes": "Zenit 26.9.2\n- Rank check now uses FivData (searches 3 pages); the old checker website is removed\n- Check now: pick the gig, then watch each keyword's result appear one by one; 5 keyword checks a day; no automatic checks\n- Keyword research (Gigs & ranking \u203a Keyword research): Zenit AI picks keywords from your gigs and checks 5 a day on FivData \u2014 competing gigs, Top Rated share, price and new arrivals, with an Easy / Medium / Hard score\n- Compare keywords (easiest, fewest gigs, newest), see when one is easier than your gig's keyword, star, save, delete or add to a gig in one tap\n- Any problem stops right away and shows the exact error, with a Try again button; nothing retries by itself\n- FivData sign-in: if FivData asks you to log in, Zenit stops and tells you; sign in on the FivData screen yourself (Zenit never sees the password), then tap Try again\n- Home shortcuts: 4 per row, slide for more\n",
- "size": 40355461,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=64"
+ "name": "Zenit 26.9.2.1",
+ "build": 65,
+ "notes": "Zenit 26.9.2.1\n- Automatic FivData rank checks and keyword research are removed; Zenit no longer opens FivData by itself\n- New: add FivData screenshots (rank checker or keyword analytics), several at once; Zenit AI reads each one\n- Keywords & comparison: every keyword with rank, competing gigs, Top Rated share, price and new arrivals, plus an Easy / Medium / Hard score\n- Weekly changes: rank moved up or down and competition grew or shrank since your last screenshot\n- Zenit AI comparison: best keywords, which of your gig keywords to swap and why, and what changed\n- Star, save, delete or add a keyword to a gig; anything that can't be read is shown with the exact reason\n",
+ "size": 40289925,
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=65"
 }
