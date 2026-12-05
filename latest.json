@@ -1,7 +1,7 @@
 {
- "name": "Zenit 26.9.2.1",
- "build": 65,
- "notes": "Zenit 26.9.2.1\n- Automatic FivData rank checks and keyword research are removed; Zenit no longer opens FivData by itself\n- New: add FivData screenshots (rank checker or keyword analytics), several at once; Zenit AI reads each one\n- Keywords & comparison: every keyword with rank, competing gigs, Top Rated share, price and new arrivals, plus an Easy / Medium / Hard score\n- Weekly changes: rank moved up or down and competition grew or shrank since your last screenshot\n- Zenit AI comparison: best keywords, which of your gig keywords to swap and why, and what changed\n- Star, save, delete or add a keyword to a gig; anything that can't be read is shown with the exact reason\n",
- "size": 40289925,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=65"
+ "name": "Zenit 26.9.2.2",
+ "build": 66,
+ "notes": "Zenit 26.9.2.2\n- Keyboard fix: no more blank area at the bottom after you minimize and come back to Zenit\n- Sync: changes that couldn't reach the server (no internet or a server error) are now kept and sent again; nothing is lost\n- Sync repair: once, each phone sends anything the server never received, so all your devices match\n- Trash now syncs across devices; anything the server refuses is shown with the reason\n- Theme, accent colour, AI choices, hidden news and the backup schedule now follow you to every device\n- Haptic feedback across the app: taps, opening a text box, tabs, switching pills, sliding cards, done and delete (works even when the phone's touch feedback is off)\n- Dark mode: no white boxes on Home; the small boxes on colourful cards are no longer black\n- Switching light/dark no longer flashes or jumps; every screen changes colour in place\n- Warmer background with your accent colour, and cards get a very soft white-to-accent gradient\n- Stats: customize it; reorder or hide any section (Customize at the end of Stats)\n- Notes: the + is the same size as the tabs and scrolls with them; tabs are no longer cut off on the right\n- Profile: Trash and Archive show the right counts\n- Server update needed: re-upload ZenitServer.zip (keep config.php)\n",
+ "size": 40355609,
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=66"
 }
