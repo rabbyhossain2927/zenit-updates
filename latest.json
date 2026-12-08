@@ -1,7 +1,7 @@
 {
- "name": "Zenit 26.9.2.5",
- "build": 69,
- "notes": "Zenit 26.9.2.5\n- News in Bangla is now translated by a quick translator instead of AI: it shows in a second or two\n",
- "size": 40779122,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=69"
+ "name": "Zenit 26.9.2.6",
+ "build": 70,
+ "notes": "Zenit 26.9.2.6\n- Today: no line under the last task, nothing sticks out of cards, one Social media section (today's data), smaller water card\n- Water card is compact and tidy everywhere (Today, Health)\n- Tabs everywhere: roomier, text never leaves its box; switching tabs is smoother\n- Tasks: Upcoming, Today, Tomorrow, Priority, Inbox, Done; This week / This month is a date filter at the top\n- Projects: status tabs plus a due-date filter button; Messages: site filter button plus box tabs\n- Stats: new minimal charts (line, capsule bars, lollipop, streak strip)\n- Health: today's activities as a grid of tiles\n- Gigs: each screenshot counts on the day you upload it; results show the change since the previous upload date\n- Leads: plain, bigger folder icons, no circle or tick\n- Family: gift ideas from shops in Bangladesh, with where to buy and price\n- Self-care: tap to edit, swipe or menu to delete, change last done date and reminder time\n- Food: change a meal's date and time, photos removed after 3 days, Today / Tomorrow / This week / This month, Old meals page for anything older than 7 days\n- Skills: simpler page, tell Zenit what you want and let it ask you questions, suggestions follow your needs\n- Idea box: full analysis page with scores, income outlook, competitors, SWOT, research and tests, timeline and comparison with your other ideas\n- Morning brief: yesterday in numbers, last 7 days charts, this week vs last week, money this month, work in hand\n- End of day: last 7 days, spending, and tomorrow's tasks\n- Ask Zenit: the chat no longer jumps while Zenit is thinking; lists no longer stutter when scrolling back up\n- Bangla translator removed\n- Server: waits and tries again when the hosting database is busy\n",
+ "size": 40845038,
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=70"
 }
