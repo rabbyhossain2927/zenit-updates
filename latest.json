@@ -1,7 +1,7 @@
 {
- "name": "Zenit 26.9.2.8",
- "build": 73,
- "notes": "Zenit 26.9.2.8\n- New: Zenit web app at zenit.rabbyhossain.com, for your computer's browser\n- Web app: sidebar on the left like the desktop design (search, Overview, Work, Life, Ask Zenit AI, your profile), pages kept a comfortable width in the middle, Ctrl K opens search\n- Web app: sign in with your Masher Hisab Google account; all data syncs with your phone\n- Web app: thin, rounded modern scrollbars; lists can be dragged with the mouse\n- Server: new deploy.php so the web app updates itself after each release\n",
- "size": 40976086,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=73"
+ "name": "Zenit 26.9.2.9",
+ "build": 74,
+ "notes": "Zenit 26.9.2.9\n- Web app: every page uses the wide screen. Cards sit side by side in two columns like the desktop design; titles, tabs and filters stay full width\n- Web app: Stats blocks pair up in two columns; All features shows more tiles per row\n- Web app: your watch data (steps, sleep, heart, workouts) shows from your phone, synced through the server\n- Phone app: no change in how it looks\n",
+ "size": 40976090,
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=74"
 }
