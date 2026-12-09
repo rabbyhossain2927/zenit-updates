@@ -1,7 +1,7 @@
 {
- "name": "Zenit 26.9.2.7",
- "build": 72,
- "notes": "Zenit 26.9.2.7\n- Social: new design. Overview tab with everything together, then one tab per platform with its logo; stats in a slider (Followers, Views, Likes, Comments, Posts, Engagement) and the graph follows the one you pick; period as a filter; Last 5 / Best 5 content; followers by platform\n- Morning brief: only today. Tasks, projects due, today's part of each goal, how much you can spend today, last night's sleep, calories to eat and burn, meetings, and a \"Don't miss today\" list (news read, opportunities seen, lessons, videos to publish, orders, leads, payments due, birthdays and holidays, habits, self-care)\n- Morning brief: idea of the day from the market; add it to your Idea box and Zenit researches it\n- End of day: what you did, what was very important and not done, what is still left, and move any of it (or all of it) to tomorrow\n- Health: the second \"Today's activities\" removed\n- Tabs inside pages: the content now fades in softly when you switch\n",
- "size": 40845014,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=72"
+ "name": "Zenit 26.9.2.8",
+ "build": 73,
+ "notes": "Zenit 26.9.2.8\n- New: Zenit web app at zenit.rabbyhossain.com, for your computer's browser\n- Web app: sidebar on the left like the desktop design (search, Overview, Work, Life, Ask Zenit AI, your profile), pages kept a comfortable width in the middle, Ctrl K opens search\n- Web app: sign in with your Masher Hisab Google account; all data syncs with your phone\n- Web app: thin, rounded modern scrollbars; lists can be dragged with the mouse\n- Server: new deploy.php so the web app updates itself after each release\n",
+ "size": 40976086,
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=73"
 }
