@@ -1,7 +1,7 @@
 {
- "name": "Zenit 26.9.3.0",
- "build": 76,
- "notes": "Zenit 26.9.3.0\n- About me (Profile): Zenit AI asks what it wants to know about you; every AI answer uses it\n- Leads: Good leads go to Pipeline, bad ones to Rejects (hidden from All), sent ones to Contacted\n- Leads: \"Copy + open Instagram chat\" opens the DM with the message copied, just paste and send\n- Social: the channels and pages doing best are on top\n- Notes: undo and redo; Zenit AI researches the topic, summarises or makes tasks\n- Video Studio: add several channels (YouTube, Facebook\u2026), each with its own plan and videos; published videos move to Published\n- Zenit AI: split a task into steps and set its priority, plan a project into tasks, fix a falling gig (task + new title, tags, description, FAQ and a short script)\n- Zenit AI: social media advice, money check, rate a video topic, a daily Business Action Report (Morning brief), and junk messages moved to Spam by itself\n- Web app: new welcome screen, real logo while loading, home with every section, a separate AI chat window, detailed Stats, calendar week view, full task editing in the side panel, project grid\n",
- "size": 41500378,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=76"
+ "name": "Zenit 26.9.3.1",
+ "build": 77,
+ "notes": "Zenit 26.9.3.1\n- New: Today's Results. Every morning Zenit AI looks at your business, tasks, money, health, social media, gigs, leads, shop and portfolio, and goals by itself\n- Each part shows yesterday's numbers compared with the day before, a 7-day chart and AI suggestions\n- Add any suggestion to Tasks, Projects, Notes or the Idea box with one tap\n- Open any past day from the date strip or the calendar; press \u21bb to make today's report again\n- Find it in More, in the Morning brief, and in the web app's sidebar\n- Web app: every page now has the desktop layout with key numbers on top\n",
+ "size": 41566062,
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=77"
 }
