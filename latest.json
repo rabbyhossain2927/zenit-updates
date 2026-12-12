@@ -1,7 +1,7 @@
 {
  "name": "Zenit 26.9.3.2",
- "build": 78,
- "notes": "Zenit 26.9.3.2\n- New: Watch later (More \u203a Business). Share a video or link from YouTube, Facebook, Instagram, TikTok or any app to Zenit, or press + to paste one\n- The title and thumbnail are found by itself; pick a group and when you will watch it\n- Videos play inside Zenit; links open in your browser; mark them watched (or swipe right), schedule a time and get a reminder\n- More: new groups (Zenit AI, Work, Business, Money, Health & life, Growth, Info), one search for places and your tasks, projects, notes and leads, plus Pinned and Recent rows\n- Gestures: swipe left or right to move between tabs\n- Hold a tab: Home = recent places, Today = new task, Stats = Today's Results, More = search\n- Today: swipe a task left to move it to tomorrow\n- Stats: swipe sideways for the period before or after; pinch to zoom between day, week, month and year\n",
- "size": 41697266,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=78"
+ "build": 81,
+ "notes": "Zenit 26.9.3.2 pre-release\n- Home: new order: pinned places, the countdown slider, Needs you (only what needs action now), Today's Results, business pulse, work, money, life (sleep, steps, water, prayer), goals and news\n- Today: tasks with Late (All to tomorrow), quick log, habits, focus, done and a journal; an End of day card after 8 PM\n- Stats: feature chips on the phone too: see any feature in detail for any range\n- Gestures: swiping between pages now works with a slow drag too, not only a quick flick; the same for Stats periods\n- Smoother: lighter page and tab animations, fewer fading layers while scrolling\n- Watch later: sharing a link to Zenit now opens only the save popup over the app you are in, not the whole app\n- Facebook videos now play inside Zenit\n- The \"open in app\" button now sits in the top corner of the video box\n- Stats gestures fixed: swipe right = earlier dates, left = later; pinch together = wider (Day \u2192 Week \u2192 Month \u2192 Year), apart = closer. A note shows what will happen while your finger moves\n- New: double-tap a task = done\n- New: hold any task, note, money entry or video = quick menu (Open, Done, Delete / Tomorrow)\n",
+ "size": 41763034,
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=81"
 }
