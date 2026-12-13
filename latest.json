@@ -1,7 +1,7 @@
 {
- "name": "Zenit 26.9.3.3",
- "build": 84,
- "notes": "Zenit 26.9.3.3\n- Smoother: switching tabs no longer rebuilds the page twice (charts and numbers don't replay, no lag); TaskOra's tab and page motion; cards rise in once when a page opens\n- Slide left\u2192right in the middle of any page: the side panel opens over that page (the page stays). Right\u2192left: back to the page you had open\n- Side panel: Home and Today at the top; add any note to it from the note's \u22ee menu\n- Hold + : the places you used lately, in a grid\n- Tap a tab twice: Notes, Projects, Gigs or Video studio open straight away\n- Cards: swipe right = done, swipe left = delete again; hold any card for its options. No more \u22ee buttons on tasks, projects, leads, folders, messages, habits\n- Home: even spacing, no blank space at the top\n- Analysis: Today / Yesterday / This week / This month; findings older than 2 weeks clear themselves\n- Chats (Ask Zenit, AI chat) scroll as one; Zenit's answers come as tidy cards with the time and Copy\n- Leads: the three AI boxes are the same size. Notes: 2 folders per row\n",
- "size": 41873966,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=84"
+ "name": "Zenit 26.9.3.4",
+ "build": 85,
+ "notes": "Zenit 26.9.3.4\n- Faster tabs: tapping Home, Today, Stats or More opens it at once (the double-tap shortcut is off, it made every tab wait)\n- Animations are back on every visit: cards rise in, numbers count up, charts and rings draw in once each time you open Home, Today or Stats (never twice)\n- New page motion: pages glide in and settle gently, the page behind sinks back a little\n- Backups pack in the background, so the app no longer freezes while backing up; only the last 5 backups are kept\n- Photos you add are compressed much more (smaller data, faster sync)\n- Hold the bell: clears every notification except today's\n- Hold + : the places you used lately, in a grid (fixed)\n- Icon picker: every icon sits in its own category (Work, Money, Health, Home, Travel, Learn, Media, Tech, Edit & arrows, Other); no \"More icons\" pile\n- Watch later: edit a video's title when saving it or on its page; posts without a real title use their caption\n",
+ "size": 39449134,
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=85"
 }
