@@ -1,7 +1,7 @@
 {
  "name": "Zenit 26.9.3.4",
- "build": 85,
- "notes": "Zenit 26.9.3.4\n- Faster tabs: tapping Home, Today, Stats or More opens it at once (the double-tap shortcut is off, it made every tab wait)\n- Animations are back on every visit: cards rise in, numbers count up, charts and rings draw in once each time you open Home, Today or Stats (never twice)\n- New page motion: pages glide in and settle gently, the page behind sinks back a little\n- Backups pack in the background, so the app no longer freezes while backing up; only the last 5 backups are kept\n- Photos you add are compressed much more (smaller data, faster sync)\n- Hold the bell: clears every notification except today's\n- Hold + : the places you used lately, in a grid (fixed)\n- Icon picker: every icon sits in its own category (Work, Money, Health, Home, Travel, Learn, Media, Tech, Edit & arrows, Other); no \"More icons\" pile\n- Watch later: edit a video's title when saving it or on its page; posts without a real title use their caption\n",
+ "build": 86,
+ "notes": "Zenit 26.9.3.4 (rebuild)\n- Phone first: everything you add or change is saved on your phone instantly and the app never waits for the server. Changes go to the server quietly in the background a moment later (and when you open the app)\n- If the internet or server is slow or down, Zenit keeps working normally; waiting changes are sent when it's back, nothing is lost\n- Photos and files are now kept as separate files on your phone, so saving, syncing and backups are much lighter and faster (your existing photos are moved automatically, once)\n- Backups still include all your photos\n",
  "size": 39449134,
- "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=85"
+ "url": "https://raw.githubusercontent.com/rabbyhossain2927/zenit-updates/main/Zenit.apk?v=86"
 }
